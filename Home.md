@@ -9,7 +9,7 @@ Purpose to include some more or less generic and valuable feature on top of the 
      * A better BOM Compare
      * Part Validation concept
      * Part variant creation
-     * Property coloring (Not implemented)
+     * Property coloring
      * Open in background (Not implemented)
      * Tree Grid View example
      * Extended API:
